@@ -14,3 +14,5 @@ Zero-dependency Python 3 script to check DNS resolution, TCP port reachability, 
 refer
 docs/sample-report.html
 samples/output-sample.json
+
+Checkout - https://topmate.io/vit_ag/2489347?utm_source=public_profile&utm_campaign=vit_ag
