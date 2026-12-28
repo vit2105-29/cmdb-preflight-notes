@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "summary": {"total": 2, "pass": 1, "warn": 1, "fail": 0},
+  "results": [
+    {"hostname": "app-node-01.example.internal", "dns": "PASS", "tcp_443": "OPEN", "tls": "VALID"},
+    {"hostname": "db-node-01.example.internal", "dns": "PASS", "tcp_1433": "TIMEOUT", "tls": "N/A"}
+  ]
+}
