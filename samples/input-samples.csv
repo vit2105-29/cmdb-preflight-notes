@@ -1,0 +1,3 @@
+hostname,ip,ports,expect_tls
+app-node-01.example.internal,10.0.10.11,"443,5985",true
+db-node-01.example.internal,10.0.10.21,"1433",false
